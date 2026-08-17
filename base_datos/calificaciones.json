@@ -1,0 +1,32 @@
+[
+  {
+    "codigo_estudiante": "EST-001",
+    "codigo_curso": "CUR-01",
+    "tipo": "Examen Parcial",
+    "nota": 16.0
+  },
+  {
+    "codigo_estudiante": "EST-001",
+    "codigo_curso": "CUR-01",
+    "tipo": "Examen Final",
+    "nota": 14.5
+  },
+  {
+    "codigo_estudiante": "EST-002",
+    "codigo_curso": "CUR-01",
+    "tipo": "Examen Parcial",
+    "nota": 11.0
+  },
+  {
+    "codigo_estudiante": "EST-002",
+    "codigo_curso": "CUR-02",
+    "tipo": "Práctica Calificada",
+    "nota": 13.0
+  },
+  {
+    "codigo_estudiante": "EST-003",
+    "codigo_curso": "CUR-03",
+    "tipo": "Examen Parcial",
+    "nota": 9.5
+  }
+]

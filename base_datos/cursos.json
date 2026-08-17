@@ -1,0 +1,23 @@
+[
+  {
+    "codigo": "CUR-01",
+    "nombre": "Programación Orientada a Objetos",
+    "nombre_corto": "POO",
+    "creditos": 5,
+    "docente": "John Bardales"
+  },
+  {
+    "codigo": "CUR-02",
+    "nombre": "Solución de problemas matemáticos aplicados al desarrollo de sistemas",
+    "nombre_corto": "Matemática Aplicada",
+    "creditos": 3,
+    "docente": "Juan Sánchez"
+  },
+  {
+    "codigo": "CUR-03",
+    "nombre": "Lectura crítica y argumentación",
+    "nombre_corto": "Lectura crítica",
+    "creditos": 3,
+    "docente": "Ayax Espinoza"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "codigo_estudiante": "EST-001",
+    "codigo_curso": "CUR-01",
+    "fecha": "2026-08-10",
+    "estado": "Presente"
+  },
+  {
+    "codigo_estudiante": "EST-002",
+    "codigo_curso": "CUR-01",
+    "fecha": "2026-08-10",
+    "estado": "Tardanza"
+  },
+  {
+    "codigo_estudiante": "EST-003",
+    "codigo_curso": "CUR-01",
+    "fecha": "2026-08-10",
+    "estado": "Ausente"
+  }
+]

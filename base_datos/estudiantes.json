@@ -1,0 +1,26 @@
+[
+  {
+    "codigo": "EST-001",
+    "nombre": "Ana Torres Quispe",
+    "correo": "ana.torres@institucion.edu.pe",
+    "carrera": "Computación e Informática"
+  },
+  {
+    "codigo": "EST-002",
+    "nombre": "Luis Ramírez Flores",
+    "correo": "luis.ramirez@institucion.edu.pe",
+    "carrera": "Ingeniería de Software"
+  },
+  {
+    "codigo": "EST-003",
+    "nombre": "María Gonzales Huamán",
+    "correo": "maria.gonzales@institucion.edu.pe",
+    "carrera": "Redes y Comunicaciones"
+  },
+  {
+    "codigo": "EST-004",
+    "nombre": "Ernesto",
+    "correo": "asd@gmai.lcom",
+    "carrera": "Computación e Informática"
+  }
+]

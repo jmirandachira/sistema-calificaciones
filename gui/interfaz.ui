@@ -1,0 +1,467 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Sistema de Calificaciones</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="styleSheet">
+    <string notr="true">QMainWindow, QWidget#centralwidget {
+    background-color: #0D1117;
+    color: #FFFFFF;
+}
+
+QTabWidget::pane {
+    background-color: #1E2535;
+    border: 1px solid #2D3748;
+    border-radius: 6px;
+}
+
+QTabBar::tab {
+    background-color: #1E2535;
+    color: #A4B3C6;
+    padding: 8px 18px;
+    border: 1px solid #2D3748;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    font-weight: bold;
+}
+
+QTabBar::tab:selected {
+    background-color: #528E95;
+    color: #FFFFFF;
+}
+
+QGroupBox {
+    background-color: #1E2535;
+    border: 1px solid #2D3748;
+    border-radius: 6px;
+    margin-top: 12px;
+    font-weight: bold;
+    color: #528E95;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding: 2px 8px;
+}
+
+QLabel {
+    color: #FFFFFF;
+}
+
+QLineEdit, QTextEdit, QSpinBox, QComboBox {
+    background-color: #0D1117;
+    color: #FFFFFF;
+    border: 1px solid #2D3748;
+    border-radius: 4px;
+    padding: 6px;
+}
+
+QLineEdit:focus, QTextEdit:focus, QSpinBox:focus, QComboBox:focus {
+    border: 1px solid #528E95;
+}
+
+QPushButton {
+    background-color: #528E95;
+    color: #FFFFFF;
+    border-radius: 4px;
+    padding: 8px 16px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #7C8B9E;
+}
+
+QPushButton:pressed {
+    background-color: #121620;
+}
+
+QTableWidget, QListWidget, QCalendarWidget {
+    background-color: #0D1117;
+    color: #FFFFFF;
+    gridline-color: #2D3748;
+    border: 1px solid #2D3748;
+}
+
+QHeaderView::section {
+    background-color: #1E2535;
+    color: #A4B3C6;
+    padding: 4px;
+    border: 1px solid #2D3748;
+}</string>
+   </property>
+   <layout class="QHBoxLayout" name="horizontalLayout_4">
+    <item>
+     <widget class="QTabWidget" name="tab_principal">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QTabBar::tab {
+    min-width: 150px;
+    padding: 8px 12px;
+}</string>
+      </property>
+      <property name="currentIndex">
+       <number>0</number>
+      </property>
+      <widget class="QWidget" name="tab_estudiantes">
+       <attribute name="title">
+        <string>Estudiantes y Cursos</string>
+       </attribute>
+       <layout class="QHBoxLayout" name="horizontalLayout">
+        <item>
+         <widget class="QGroupBox" name="group_estudiantes">
+          <property name="title">
+           <string>Registro de Estudiantes</string>
+          </property>
+          <layout class="QFormLayout" name="formLayout">
+           <item row="0" column="0">
+            <widget class="QLabel" name="lbl_estudiante_codigo">
+             <property name="text">
+              <string>Código:</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="1">
+            <widget class="QLineEdit" name="txt_estudiante_codigo">
+             <property name="placeholderText">
+              <string>Ej: EST-001</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QLabel" name="lbl_estudiante_nombre">
+             <property name="text">
+              <string>Nombre:</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QLineEdit" name="txt_estudiante_nombre">
+             <property name="placeholderText">
+              <string>Nombres y Apellidos</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="0">
+            <widget class="QLabel" name="lbl_estudiante_correo">
+             <property name="text">
+              <string>Correo:</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="1">
+            <widget class="QLineEdit" name="txt_estudiante_correo">
+             <property name="placeholderText">
+              <string>correo@institucion.edu.pe</string>
+             </property>
+            </widget>
+           </item>
+           <item row="3" column="0">
+            <widget class="QLabel" name="lbl_estudiante_carrera">
+             <property name="text">
+              <string>Carrera:</string>
+             </property>
+            </widget>
+           </item>
+           <item row="3" column="1">
+            <widget class="QComboBox" name="combo_estudiante_carrera"/>
+           </item>
+           <item row="4" column="0">
+            <widget class="QPushButton" name="btn_guardar_estudiante">
+             <property name="text">
+              <string>Guardar Estudiante</string>
+             </property>
+            </widget>
+           </item>
+           <item row="4" column="1">
+            <widget class="QPushButton" name="btn_limpiar_estudiante">
+             <property name="text">
+              <string>Limpiar Campos</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QGroupBox" name="group_cursos">
+          <property name="title">
+           <string>Listado de Cursos</string>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout">
+           <item>
+            <widget class="QListWidget" name="lista_cursos"/>
+           </item>
+           <item>
+            <widget class="QPushButton" name="btn_actualizar_cursos">
+             <property name="text">
+              <string>Cargar Cursos</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="tab_calificaciones">
+       <attribute name="title">
+        <string>Calificaciones</string>
+       </attribute>
+       <layout class="QHBoxLayout" name="horizontalLayout_2">
+        <item>
+         <widget class="QGroupBox" name="group_ingreso_notas">
+          <property name="title">
+           <string>Ingreso de Calificaciones</string>
+          </property>
+          <layout class="QFormLayout" name="formLayout_2">
+           <item row="0" column="0">
+            <widget class="QLabel" name="lbl_nota_estudiante">
+             <property name="text">
+              <string>Estudiante:</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="1">
+            <widget class="QComboBox" name="combo_nota_estudiante"/>
+           </item>
+           <item row="1" column="0">
+            <widget class="QLabel" name="lbl_nota_curso">
+             <property name="text">
+              <string>Curso:</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QComboBox" name="combo_nota_curso"/>
+           </item>
+           <item row="2" column="0">
+            <widget class="QLabel" name="lbl_nota_tipo">
+             <property name="text">
+              <string>Evaluación:</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="1">
+            <widget class="QComboBox" name="combo_nota_tipo"/>
+           </item>
+           <item row="3" column="0">
+            <widget class="QLabel" name="lbl_nota_valor">
+             <property name="text">
+              <string>Nota (0-20):</string>
+             </property>
+            </widget>
+           </item>
+           <item row="3" column="1">
+            <widget class="QDoubleSpinBox" name="spin_nota_valor">
+             <property name="minimum">
+              <double>0.000000000000000</double>
+             </property>
+             <property name="maximum">
+              <double>20.000000000000000</double>
+             </property>
+             <property name="singleStep">
+              <double>0.500000000000000</double>
+             </property>
+            </widget>
+           </item>
+           <item row="4" column="0" colspan="2">
+            <widget class="QPushButton" name="btn_guardar_nota">
+             <property name="text">
+              <string>Registrar Calificación</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="tabla_calificaciones">
+          <column>
+           <property name="text">
+            <string>Estudiante</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Curso</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Evaluación</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Nota</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Estado</string>
+           </property>
+          </column>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="tab_asistencia">
+       <attribute name="title">
+        <string>Asistencia</string>
+       </attribute>
+       <layout class="QHBoxLayout" name="horizontalLayout_3">
+        <item>
+         <widget class="QGroupBox" name="group_control_asistencia">
+          <property name="title">
+           <string>Control y Fecha</string>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_2">
+           <item>
+            <widget class="QCalendarWidget" name="calendar_asistencia"/>
+           </item>
+           <item>
+            <widget class="QLabel" name="lbl_asistencia_curso">
+             <property name="text">
+              <string>Curso:</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QComboBox" name="combo_asistencia_curso"/>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QGroupBox" name="group_registro_asistencia">
+          <property name="title">
+           <string>Lista de Asistencia</string>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_3">
+           <item>
+            <widget class="QTableWidget" name="tabla_asistencia">
+             <column>
+              <property name="text">
+               <string>Código</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Estudiante</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Estado</string>
+              </property>
+             </column>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="btn_guardar_asistencia">
+             <property name="text">
+              <string>Guardar Asistencia del Día</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="tab_reportes">
+       <attribute name="title">
+        <string>Reportes</string>
+       </attribute>
+       <layout class="QHBoxLayout" name="horizontalLayout_5">
+        <item>
+         <widget class="QGroupBox" name="group_filtros_reporte">
+          <property name="title">
+           <string>Filtros Reporte</string>
+          </property>
+          <layout class="QFormLayout" name="formLayout_3">
+           <item row="0" column="0">
+            <widget class="QLabel" name="lbl_reporte_tipo">
+             <property name="text">
+              <string>Tipo de Reporte:</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="1">
+            <widget class="QComboBox" name="combo_reporte_tipo"/>
+           </item>
+           <item row="1" column="0">
+            <widget class="QLabel" name="lbl_reporte_curso">
+             <property name="text">
+              <string>Curso:</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QComboBox" name="combo_reporte_curso"/>
+           </item>
+           <item row="2" column="0" colspan="2">
+            <widget class="QPushButton" name="btn_generar_reporte">
+             <property name="text">
+              <string>Generar Reporte</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QGroupBox" name="group_vista_reporte">
+          <property name="title">
+           <string>Resultados y Exportación</string>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_4">
+           <item>
+            <widget class="QTableWidget" name="tabla_reporte"/>
+           </item>
+           <item>
+            <widget class="QPushButton" name="btn_exportar_txt">
+             <property name="text">
+              <string>Exportar a TXT:</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>33</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

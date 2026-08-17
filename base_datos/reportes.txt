@@ -1,0 +1,13 @@
+====================================================================
+REPORTE: Consolidado de Promedios
+Fecha de generación: 2026-08-15 12:33
+Total de registros: 4
+====================================================================
+Estudiante            | Curso               | Promedio | Estado     
+----------------------+---------------------+----------+------------
+Ana Torres Quispe     | POO                 | 15.25    | Aprobado   
+Luis Ramírez Flores   | POO                 | 11.0     | Desaprobado
+Luis Ramírez Flores   | Matemática Aplicada | 13.0     | Aprobado   
+María Gonzales Huamán | Lectura crítica     | 9.5      | Desaprobado
+----------------------+---------------------+----------+------------
+Resumen: 2 aprobado(s) | 2 desaprobado(s)
